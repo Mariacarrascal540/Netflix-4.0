@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Navigation</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css">
+    <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+    <nav>
+        <a href="#home" data-slide-index="0" navigation-type="slide" animation-type="fade">Home</a>
+        <a href="#movies" data-slide-index="1" navigation-type="slide" animation-type="slide-up">Movies</a>
+        <a href="#profile" data-slide-index="2" navigation-type="slide" animation-type="scale">Profile</a>
+        <a href="#info-modal" navigation-type="modal" animation-type="modal-pop">Info</a>
+        <svg id="movie-svg-icon" class="movie_icon" width="28" height="28" viewBox="0 0 24 24" aria-label="Movie icon">
+            <rect class="icon_frame" x="2" y="4" width="20" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"></rect>
+            <polygon class="icon_play" points="10,8 16,12 10,16" fill="currentColor"></polygon>
+        </svg>
+    </nav>
+    <main class="swiper swiper-container">
+        <div class="swiper-wrapper">
+            <section id="home" class="swiper-slide">
+                <h1>Welcome to Netflix</h1>
+                <p>This is the Home section.</p>
+            </section>
+            <section id="movies" class="swiper-slide">
+                <h1>Movies</h1>
+                <p>Explore our collection of movies.</p>
+            
+                <div class="favorites-board">
+                    <div class="fav-zone" data-zone="favorites">
+                        <h2>Favorites</h2>
+                        <div class="fav-item draggable" data-id="m1">Interstellar</div>
+                        <div class="fav-item draggable" data-id="m2">E.T.</div>
+                    </div>
+            
+                    <div class="fav-zone" data-zone="watchlist">
+                        <h2>Watch Later</h2>
+                    </div>
+                </div>
+            </section>
+            <section id="profile" class="swiper-slide">
+                <h1>Your Profile</h1>
+                <p>Manage your account and preferences.</p>
+            </section>
+        </div>
+        <div class="swiper-pagination"></div>
+    </main>
+
+    <div id="info-modal" class="modal_window closed">
+        <div class="modal_content">
+            <h2>Información</h2>
+            <p>Ventana modal animada con AnimeJS.</p>
+            <button type="button" id="close-modal">Cerrar</button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="./app/Navigation.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/interactjs/dist/interact.min.js"></script>
+    <script src="./app/Dragdrop.js"></script>
+</body>
+</html>

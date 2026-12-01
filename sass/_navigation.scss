@@ -1,0 +1,51 @@
+$nav-bg: #333;
+$nav-color: #fff;
+$accent-color: #e50914;
+$base-padding: 20px;
+
+@mixin movil {
+    @media screen and (max-width: 600px) {
+        @content;
+    }
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    background-color: $nav-bg;
+    color: $nav-color;
+    padding: 10px;
+    display: flex;
+    gap: 15px;
+
+    a {
+        color: $nav-color;
+        margin: 0 10px;
+        text-decoration: none;
+        transition: color 250ms ease;
+
+        &:hover {
+            color: $accent-color;
+            text-decoration: underline;
+        }
+    }
+
+    @include movil {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+}
+
+.swiper-container {
+    width: 100%;
+    min-height: 80vh;
+}
+
+section.swiper-slide {
+    padding: $base-padding;
+    box-sizing: border-box;
+}

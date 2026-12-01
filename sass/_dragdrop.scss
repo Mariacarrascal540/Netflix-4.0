@@ -1,0 +1,38 @@
+.favorites-board {
+    display: flex;
+    gap: 20px;
+    margin-top: 15px;
+
+    @include movil {
+        flex-direction: column;
+    }
+}
+
+.fav-zone {
+    flex: 1;
+    min-height: 160px;
+    padding: 15px;
+    border: 2px dashed #999;
+    border-radius: 6px;
+    transition: background-color 250ms ease, border-color 250ms ease;
+
+    &.drag-over {
+        background-color: rgba(229, 9, 20, 0.08);
+        border-color: $accent-color;
+    }
+}
+
+.fav-item {
+    background-color: #222;
+    color: #fff;
+    padding: 10px 14px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    cursor: grab;
+    touch-action: none;
+    user-select: none;
+
+    &:active {
+        cursor: grabbing;
+    }
+}

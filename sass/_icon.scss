@@ -1,0 +1,25 @@
+// Animación adicional (Fase 4): el icono SVG de película reacciona al pasar el ratón
+.movie_icon {
+    color: $nav-color;
+    margin-left: auto; // lo empuja a la derecha del menú
+
+    .icon_frame {
+        transition: stroke 250ms ease;
+    }
+
+    .icon_play {
+        transform-origin: center;
+        transition: transform 300ms ease, fill 300ms ease;
+    }
+
+    &:hover {
+        .icon_frame {
+            stroke: $accent-color;
+        }
+
+        .icon_play {
+            transform: scale(1.4);
+            fill: $accent-color;
+        }
+    }
+}

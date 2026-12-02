@@ -1,9 +1,4 @@
-# Informe de la Cuarta Parte: Navegación, SASS, Drag and Drop y animaciones
-
-Asignatura: Tecnologías Móviles y Web · Proyecto: Netflix (SPA) · Alumna: María Carrascal
-
-Web publicada: https://mariacarrascal540.github.io/Netflix-4.0/
-
+# Informe
 ## 1. Familiarización con el proyecto (Fase 0)
 
 El proyecto de partida es una Single Page Application: un único `index.html` con tres secciones (`home`, `movies` y `profile`), un archivo `app/Navigation.js` y un CSS sencillo. En la versión base, `Navigation.js` escuchaba el clic de los enlaces `<a>` y mostraba una sección con `display: block` y ocultaba las demás con `display: none`. Antes de modificar nada leí los tres archivos para entender cómo se relacionan el `href` de cada enlace con el `id` de cada sección.

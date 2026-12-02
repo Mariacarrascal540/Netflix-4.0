@@ -30,7 +30,7 @@ nav a:hover {
 
 .swiper-container {
   width: 100%;
-  min-height: 80vh;
+  height: 80vh;
 }
 
 section.swiper-slide {
@@ -60,6 +60,10 @@ section.swiper-slide {
   padding: 20px;
   border-radius: 6px;
   max-width: 90%;
+}
+
+.favorites-section {
+  padding: 0 20px 20px;
 }
 
 .favorites-board {

@@ -12,6 +12,7 @@ document.addEventListener('DOMContentLoaded', () => {
             start(ev) {
                 ev.target.classList.add('is-dragging');
                 ev.target.dropped = false;
+                ev.target.style.transition = 'none';   // mientras se arrastra no debe haber transición
             },
             move(ev) {
                 // Posición acumulada: la anterior + lo que se ha movido el puntero (delta)
@@ -22,17 +23,12 @@ document.addEventListener('DOMContentLoaded', () => {
             end(ev) {
                 ev.target.classList.remove('is-dragging');
 
-                // Si no cayó dentro de una zona, vuelve a su sitio con una animación
+                // Si no cayó dentro de una zona, vuelve a su sitio con una transición CSS
                 if (!ev.target.dropped) {
                     ev.target.posX = 0;
                     ev.target.posY = 0;
-                    anime({
-                        targets: [ev.target],
-                        translateX: 0,
-                        translateY: 0,
-                        duration: 200,
-                        easing: 'easeOutQuad'
-                    });
+                    ev.target.style.transition = 'transform 250ms ease-out';
+                    ev.target.style.transform = 'translate(0px, 0px)';
                 }
             }
         }
